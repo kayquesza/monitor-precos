@@ -1,12 +1,4 @@
 {
-  "pelandobr/99494::MacBook": {
-    "channel": "pelandobr",
-    "post_id": "pelandobr/99494",
-    "product": "MacBook",
-    "url": "https://t.me/pelandobr/99494",
-    "published_at": "2026-11-01T16:48:04+00:00",
-    "notified_at": "2026-11-01T18:39:56.496838+00:00"
-  },
   "pelandobr/99620::MacBook": {
     "channel": "pelandobr",
     "post_id": "pelandobr/99620",
@@ -742,5 +734,21 @@
     "url": "https://t.me/Fraguas84Oficial/50156",
     "published_at": "2026-11-30T18:18:56+00:00",
     "notified_at": "2026-11-30T22:46:25.333046+00:00"
+  },
+  "ctofertascelulares/32665::Samsung Galaxy A57": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32665",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/ctofertascelulares/32665",
+    "published_at": "2026-12-01T12:21:11+00:00",
+    "notified_at": "2026-12-02T09:13:23.322987+00:00"
+  },
+  "pelandobr/103974::Samsung Galaxy A57": {
+    "channel": "pelandobr",
+    "post_id": "pelandobr/103974",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/pelandobr/103974",
+    "published_at": "2026-12-02T03:24:05+00:00",
+    "notified_at": "2026-12-02T09:13:24.766323+00:00"
   }
 }
