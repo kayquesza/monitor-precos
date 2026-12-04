@@ -1,44 +1,4 @@
 {
-  "ctofertascelulares/32384::Samsung Galaxy A57": {
-    "channel": "ctofertascelulares",
-    "post_id": "ctofertascelulares/32384",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/ctofertascelulares/32384",
-    "published_at": "2026-11-03T11:42:11+00:00",
-    "notified_at": "2026-11-03T15:39:31.395625+00:00"
-  },
-  "escolhasegura/24749::Samsung Galaxy A57": {
-    "channel": "escolhasegura",
-    "post_id": "escolhasegura/24749",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/escolhasegura/24749",
-    "published_at": "2026-11-03T18:53:28+00:00",
-    "notified_at": "2026-11-03T21:15:34.334086+00:00"
-  },
-  "BenchPromos/27770::Samsung Galaxy A57": {
-    "channel": "BenchPromos",
-    "post_id": "BenchPromos/27770",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/BenchPromos/27770",
-    "published_at": "2026-11-03T19:17:25+00:00",
-    "notified_at": "2026-11-03T21:15:36.991282+00:00"
-  },
-  "Fraguas84Oficial/44089::Samsung Galaxy A57": {
-    "channel": "Fraguas84Oficial",
-    "post_id": "Fraguas84Oficial/44089",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/Fraguas84Oficial/44089",
-    "published_at": "2026-11-04T00:10:00+00:00",
-    "notified_at": "2026-11-04T01:31:20.640340+00:00"
-  },
-  "pelandobr/99820::Samsung Galaxy A57": {
-    "channel": "pelandobr",
-    "post_id": "pelandobr/99820",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/pelandobr/99820",
-    "published_at": "2026-11-04T00:00:09+00:00",
-    "notified_at": "2026-11-04T01:31:21.868179+00:00"
-  },
   "ctofertascelulares/32389::Samsung Galaxy A57": {
     "channel": "ctofertascelulares",
     "post_id": "ctofertascelulares/32389",
@@ -782,5 +742,53 @@
     "url": "https://t.me/ctofertascelulares/32689",
     "published_at": "2026-12-03T01:27:11+00:00",
     "notified_at": "2026-12-03T11:35:30.075427+00:00"
+  },
+  "ctofertascelulares/32693::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32693",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32693",
+    "published_at": "2026-12-03T12:45:14+00:00",
+    "notified_at": "2026-12-04T07:23:23.476194+00:00"
+  },
+  "ctofertascelulares/32695::Samsung Galaxy A57": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32695",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/ctofertascelulares/32695",
+    "published_at": "2026-12-03T12:51:16+00:00",
+    "notified_at": "2026-12-04T07:23:23.947233+00:00"
+  },
+  "ctofertascelulares/32696::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32696",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32696",
+    "published_at": "2026-12-03T13:24:11+00:00",
+    "notified_at": "2026-12-04T07:23:24.383093+00:00"
+  },
+  "ctofertascelulares/32697::Samsung Galaxy A57": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32697",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/ctofertascelulares/32697",
+    "published_at": "2026-12-03T13:27:13+00:00",
+    "notified_at": "2026-12-04T07:23:24.825783+00:00"
+  },
+  "ctofertascelulares/32698::Samsung Galaxy A57": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32698",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/ctofertascelulares/32698",
+    "published_at": "2026-12-03T13:39:15+00:00",
+    "notified_at": "2026-12-04T07:23:25.253892+00:00"
+  },
+  "ctofertascelulares/32703::Samsung Galaxy A57": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32703",
+    "product": "Samsung Galaxy A57",
+    "url": "https://t.me/ctofertascelulares/32703",
+    "published_at": "2026-12-03T17:15:16+00:00",
+    "notified_at": "2026-12-04T07:23:25.693153+00:00"
   }
 }
