@@ -1,12 +1,4 @@
 {
-  "Fraguas84Oficial/47249::Samsung Galaxy A57": {
-    "channel": "Fraguas84Oficial",
-    "post_id": "Fraguas84Oficial/47249",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/Fraguas84Oficial/47249",
-    "published_at": "2026-11-17T12:04:04+00:00",
-    "notified_at": "2026-11-17T12:12:10.832808+00:00"
-  },
   "pelandobr/101843::Samsung Galaxy S25": {
     "channel": "pelandobr",
     "post_id": "pelandobr/101843",
@@ -726,5 +718,13 @@
     "url": "https://t.me/cupons_desconto/85362",
     "published_at": "2026-12-16T18:40:19+00:00",
     "notified_at": "2026-12-16T23:33:52.202175+00:00"
+  },
+  "ctofertascelulares/32826::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32826",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32826",
+    "published_at": "2026-12-17T11:33:08+00:00",
+    "notified_at": "2026-12-17T16:55:42.289737+00:00"
   }
 }
