@@ -1,12 +1,4 @@
 {
-  "ctofertascelulares/32512::Samsung Galaxy A57": {
-    "channel": "ctofertascelulares",
-    "post_id": "ctofertascelulares/32512",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/ctofertascelulares/32512",
-    "published_at": "2026-11-21T11:51:10+00:00",
-    "notified_at": "2026-11-21T17:41:54.597363+00:00"
-  },
   "pelandobr/102471::Samsung Galaxy S25 FE": {
     "channel": "pelandobr",
     "post_id": "pelandobr/102471",
@@ -646,5 +638,21 @@
     "url": "https://t.me/escolhasegura/27228",
     "published_at": "2026-12-18T21:37:01+00:00",
     "notified_at": "2026-12-18T23:59:39.681303+00:00"
+  },
+  "escolhasegura/27264::MacBook": {
+    "channel": "escolhasegura",
+    "post_id": "escolhasegura/27264",
+    "product": "MacBook",
+    "url": "https://t.me/escolhasegura/27264",
+    "published_at": "2026-12-21T15:41:01+00:00",
+    "notified_at": "2026-12-21T19:25:33.643200+00:00"
+  },
+  "ctofertascelulares/32855::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32855",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32855",
+    "published_at": "2026-12-21T16:42:10+00:00",
+    "notified_at": "2026-12-21T19:25:35.030656+00:00"
   }
 }
