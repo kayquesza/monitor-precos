@@ -1,12 +1,4 @@
 {
-  "ctofertascelulares/32642::Samsung Galaxy A57": {
-    "channel": "ctofertascelulares",
-    "post_id": "ctofertascelulares/32642",
-    "product": "Samsung Galaxy A57",
-    "url": "https://t.me/ctofertascelulares/32642",
-    "published_at": "2026-11-28T13:09:12+00:00",
-    "notified_at": "2026-11-28T13:26:34.766399+00:00"
-  },
   "escolhasegura/26163::Samsung Galaxy S25 FE": {
     "channel": "escolhasegura",
     "post_id": "escolhasegura/26163",
@@ -438,5 +430,53 @@
     "url": "https://t.me/cupons_desconto/85607",
     "published_at": "2026-12-27T12:40:12+00:00",
     "notified_at": "2026-12-27T16:04:45.381914+00:00"
+  },
+  "escolhasegura/27394::Samsung Galaxy S25": {
+    "channel": "escolhasegura",
+    "post_id": "escolhasegura/27394",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/escolhasegura/27394",
+    "published_at": "2026-12-28T14:56:01+00:00",
+    "notified_at": "2026-12-28T17:42:11.847238+00:00"
+  },
+  "ctofertascelulares/32890::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32890",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32890",
+    "published_at": "2026-12-28T14:18:13+00:00",
+    "notified_at": "2026-12-28T17:42:12.777837+00:00"
+  },
+  "ctofertascelulares/32891::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32891",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32891",
+    "published_at": "2026-12-28T14:30:14+00:00",
+    "notified_at": "2026-12-28T17:42:13.192900+00:00"
+  },
+  "ctofertascelulares/32893::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32893",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32893",
+    "published_at": "2026-12-28T15:36:14+00:00",
+    "notified_at": "2026-12-28T17:42:13.610411+00:00"
+  },
+  "ctofertascelulares/32894::Samsung Galaxy S25": {
+    "channel": "ctofertascelulares",
+    "post_id": "ctofertascelulares/32894",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/ctofertascelulares/32894",
+    "published_at": "2026-12-28T16:09:13+00:00",
+    "notified_at": "2026-12-28T17:42:14.020064+00:00"
+  },
+  "Fraguas84Oficial/53139::Samsung Galaxy S25": {
+    "channel": "Fraguas84Oficial",
+    "post_id": "Fraguas84Oficial/53139",
+    "product": "Samsung Galaxy S25",
+    "url": "https://t.me/Fraguas84Oficial/53139",
+    "published_at": "2026-12-28T13:07:21+00:00",
+    "notified_at": "2026-12-28T17:42:14.817548+00:00"
   }
 }
